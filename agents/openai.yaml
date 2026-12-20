@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hayu 项目安装向导"
+  short_description: "选择新项目位置，安装需求池、版本和任务模板，初始化 Git 并检查结构"
+  default_prompt: "用 $hayu-product 根据已确认的项目目标和边界，打开选址向导并建立本地项目。"
